@@ -36,9 +36,11 @@ Note que criaremos a view como uma função do Python.
 
 b. Criação do template da página _*home*_:
 Para criar o template vamos criar uma pasta dentro de portifolio chamada _*tamplates*_. Em seguida, criamos o arquivo home.html dentro dela:
+
 <img width="124" height="68" alt="image" src="https://github.com/user-attachments/assets/8f128494-c36a-4d97-ba2a-b967a97d7e8c" />
 
 Em  seguida, editamos esse arquivo com o comando html 5 <Enter> (a estrutura da página será completada pelo VSCode). Editamos o seu conteúdo da seguinte forma:
+
 <img width="659" height="610" alt="image" src="https://github.com/user-attachments/assets/6f0f15ea-3d88-415f-8d2d-bf7523b723d6" />
 
 c. Criação da URL:
