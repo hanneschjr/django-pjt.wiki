@@ -1,1 +1,1 @@
-[Próxima: Tornando a Página Dinâmica com Templates Tags](https://github.com/hanneschjr/django-pjt/wiki/2.-Tornando-a-P%C3%A1gina-Din%C3%A2mica-com-Tamplates-Tags)
+Colocar o footer aqui.
