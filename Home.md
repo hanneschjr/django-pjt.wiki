@@ -1,4 +1,4 @@
-## [1. Desenvolvendo a estrutura básica do Projeto](https://github.com/hanneschjr/django-pjt/wiki/1.-Desenvolvendo-a-estrutura-b%C3%A1sica-do-Projeto)
+## [1. Desenvolvendo a estrutura básica do Projeto](https://github.com/hanneschjr/django-pjt/wiki/1.-Desenvolvendo-a-estrutura-b%C3%A1sica-do-Projeto:-constru%C3%ADndo-a-p%C3%A1gina-%22home%22)
 ## [2. Tornando a página Dinâmica com Templates Tags](https://github.com/hanneschjr/django-pjt/wiki/2.-Tornando-a-P%C3%A1gina-Din%C3%A2mica-com-Templates-Tags)
 ## [3. Listando meus  Projetos](https://github.com/hanneschjr/django-pjt/wiki/3.-Listando-Meus-Projetos)
 ## [4. Criando a página "Detalhes do Projeto" e implementando URL com passagem de parâmetros](https://github.com/hanneschjr/django-pjt/wiki/4.-Criando-a-p%C3%A1gina-%22Detalhes-do-Projeto%22-e--implementando-URL-com-passagem-de-par%C3%A2metros)
