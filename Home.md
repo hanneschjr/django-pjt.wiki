@@ -4,3 +4,5 @@
 ## [3. Listando meus  projetos](https://github.com/hanneschjr/django-pjt/wiki/3.-Listando-Meus-Projetos)
 ## [4. Criando a página "Detalhes do Projeto" e implementando URL com passagem de parâmetros](https://github.com/hanneschjr/django-pjt/wiki/4.-Criando-a-p%C3%A1gina-%22Detalhes-do-Projeto%22-e--implementando-URL-com-passagem-de-par%C3%A2metros)
 ## [5. Herança de templates: criando o template "Base"](https://github.com/hanneschjr/django-pjt/wiki/5.-Heran%C3%A7a-de-Templates:-Criando-o-Template-Base)
+## [6. Melhorando o projeto utilizando "Herança de Templates"](https://github.com/hanneschjr/django-pjt/wiki/6.-Melhorando-o-projeto-utilizando-%22Heran%C3%A7a-de-Templates%22)
+## [7. Desenvolvendo o Front‐End com V0 Dev](https://github.com/hanneschjr/django-pjt/wiki/7.-Desenvolvendo-o-Front%E2%80%90End-com-V0-Dev)
