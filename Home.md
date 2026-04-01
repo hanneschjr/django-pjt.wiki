@@ -7,3 +7,4 @@
 ## [6. Melhorando o projeto utilizando "Herança de Templates"](https://github.com/hanneschjr/django-pjt/wiki/6.-Melhorando-o-projeto-utilizando-%22Heran%C3%A7a-de-Templates%22)
 ## [7. Desenvolvendo o Front‐End com V0 Dev](https://github.com/hanneschjr/django-pjt/wiki/7.-Desenvolvendo-o-Front%E2%80%90End-com-V0-Dev)
 ## [8. Organizando o código usando arquivos estáticos](https://github.com/hanneschjr/django-pjt/wiki/8.-Organizando-o-c%C3%B3digo-usando-arquivos-est%C3%A1ticos)
+## [9. Inserindo uma foto no perfil](https://github.com/hanneschjr/django-pjt/wiki/9.-Inserindo-uma-foto-no-perfil)
