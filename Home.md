@@ -1,12 +1,12 @@
 ## Sumário:
 ### 1ª Parte: Desenvolvendo o Portifólio sem BD
-#### [1. Desenvolvendo a estrutura básica do projeto: construindo a página "Home"](https://github.com/hanneschjr/django-pjt/wiki/1.-Desenvolvendo-a-estrutura-b%C3%A1sica-do-Projeto:-constru%C3%ADndo-a-p%C3%A1gina-%22home%22)
-#### [2. Tornando a página dinâmica com "Templates Tags"](https://github.com/hanneschjr/django-pjt/wiki/2.-Tornando-a-P%C3%A1gina-Din%C3%A2mica-com-Templates-Tags)
-#### [3. Listando meus  projetos](https://github.com/hanneschjr/django-pjt/wiki/3.-Listando-Meus-Projetos)
-#### [4. Criando a página "Detalhes do Projeto" e implementando URL com passagem de parâmetros](https://github.com/hanneschjr/django-pjt/wiki/4.-Criando-a-p%C3%A1gina-%22Detalhes-do-Projeto%22-e--implementando-URL-com-passagem-de-par%C3%A2metros)
-#### [5. Herança de templates: criando o template "Base"](https://github.com/hanneschjr/django-pjt/wiki/5.-Heran%C3%A7a-de-Templates:-Criando-o-Template-Base)
-#### [6. Melhorando o projeto utilizando "Herança de Templates"](https://github.com/hanneschjr/django-pjt/wiki/6.-Melhorando-o-projeto-utilizando-%22Heran%C3%A7a-de-Templates%22)
-#### [7. Desenvolvendo o Front‐End com V0 Dev](https://github.com/hanneschjr/django-pjt/wiki/7.-Desenvolvendo-o-Front%E2%80%90End-com-V0-Dev)
-#### [8. Organizando o código usando arquivos estáticos](https://github.com/hanneschjr/django-pjt/wiki/8.-Organizando-o-c%C3%B3digo-usando-arquivos-est%C3%A1ticos)
-#### [9. Inserindo uma foto no perfil](https://github.com/hanneschjr/django-pjt/wiki/9.-Inserindo-uma-foto-no-perfil)
+#### [1. Desenvolvendo a estrutura básica do projeto: construindo a página "Home"](https://github.com/hanneschjr/django-pjt/wiki/1.1.-Desenvolvendo-a-estrutura-b%C3%A1sica-do-Projeto:-constru%C3%ADndo-a-p%C3%A1gina-%22home%22)
+#### [2. Tornando a página dinâmica com "Templates Tags"](https://github.com/hanneschjr/django-pjt/wiki/1.2.-Tornando-a-P%C3%A1gina-Din%C3%A2mica-com-Templates-Tags)
+#### [3. Listando meus  projetos](https://github.com/hanneschjr/django-pjt/wiki/1.3.-Listando-Meus-Projetos)
+#### [4. Criando a página "Detalhes do Projeto" e implementando URL com passagem de parâmetros](https://github.com/hanneschjr/django-pjt/wiki/1.4.-Criando-a-p%C3%A1gina-%22Detalhes-do-Projeto%22-e--implementando-URL-com-passagem-de-par%C3%A2metros)
+#### [5. Herança de templates: criando o template "Base"](https://github.com/hanneschjr/django-pjt/wiki/1.5.-Heran%C3%A7a-de-Templates:-Criando-o-Template-Base)
+#### [6. Melhorando o projeto utilizando "Herança de Templates"](https://github.com/hanneschjr/django-pjt/wiki/1.6.-Melhorando-o-projeto-utilizando-%22Heran%C3%A7a-de-Templates%22)
+#### [7. Desenvolvendo o Front‐End com V0 Dev](https://github.com/hanneschjr/django-pjt/wiki/1.7.-Desenvolvendo-o-Front%E2%80%90End-com-V0-Dev)
+#### [8. Organizando o código usando arquivos estáticos](https://github.com/hanneschjr/django-pjt/wiki/1.8.-Organizando-o-c%C3%B3digo-usando-arquivos-est%C3%A1ticos)
+#### [9. Inserindo uma foto no perfil](https://github.com/hanneschjr/django-pjt/wiki/1.9.-Inserindo-uma-foto-no-perfil)
 ### 2ª Parte: Trabalhando com BD
