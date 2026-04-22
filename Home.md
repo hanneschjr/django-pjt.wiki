@@ -11,3 +11,4 @@
 #### [1.9. Inserindo uma foto no perfil](https://github.com/hanneschjr/django-pjt/wiki/1.9.-Inserindo-uma-foto-no-perfil)
 ### 2ª Parte: Trabalhando com BD
 #### [2.1. Criando os Models](https://github.com/hanneschjr/django-pjt/wiki/2.1.-Criando-os-Models)
+#### [2.2. Inserindo registros nas tabelas com o Django Admin](https://github.com/hanneschjr/django-pjt/wiki/2.2-Inserindo-Registros-nas-Tabelas-pelo-Django-Admin)
