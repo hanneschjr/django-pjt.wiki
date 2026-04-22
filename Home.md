@@ -10,4 +10,4 @@
 #### [1.8. Organizando o código usando arquivos estáticos](https://github.com/hanneschjr/django-pjt/wiki/1.8.-Organizando-o-c%C3%B3digo-usando-arquivos-est%C3%A1ticos)
 #### [1.9. Inserindo uma foto no perfil](https://github.com/hanneschjr/django-pjt/wiki/1.9.-Inserindo-uma-foto-no-perfil)
 ### 2ª Parte: Trabalhando com BD
-#### [2.1. Criando os Models]()
+#### [2.1. Criando os Models](https://github.com/hanneschjr/django-pjt/wiki/2.1.-Criando-os-Models)
