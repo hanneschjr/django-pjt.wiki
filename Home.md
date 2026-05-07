@@ -14,4 +14,5 @@
 #### [2.2. Inserindo registros nas tabelas com o Django Admin](https://github.com/hanneschjr/django-pjt/wiki/2.2-Inserindo-Registros-nas-Tabelas-pelo-Django-Admin)
 #### [2.3. Atualizando os templates para receber os dados vindos dos models](https://github.com/hanneschjr/django-pjt/wiki/2.3.-Atualizando-os-templates-para-receber-os-dados-vindos-dos-models)
 ### 3ª Parte: Melhorando o Portifólio
-#### [3.1. Implementado Formulários](https://github.com/hanneschjr/django-pjt/wiki/3.1-implementando-um-Formul%C3%A1rio)
+#### [3.1. Implementando Formulários](https://github.com/hanneschjr/django-pjt/wiki/3.1-implementando-um-Formul%C3%A1rio)
+#### [3.2. Implementando o Modal](https://github.com/hanneschjr/django-pjt/wiki/3.2.-Implementado-o-Modal)
