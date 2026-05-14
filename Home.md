@@ -17,3 +17,4 @@
 #### [3.1. Implementando Formulários](https://github.com/hanneschjr/django-pjt/wiki/3.1-implementando-um-Formul%C3%A1rio)
 #### [3.2. Implementando o Modal](https://github.com/hanneschjr/django-pjt/wiki/3.2.-Implementado-o-Modal)
 #### [3.3. Configurando o Django para Acessar Serviço SMTP](https://github.com/hanneschjr/django-pjt/wiki/3.3.-Configurando-o-Django-para-acessar-servi%C3%A7o-SMTP)
+#### [3.4. Implementando reCaptcha](https://github.com/hanneschjr/django-pjt/wiki/3.3.-Configurando-o-Django-para-acessar-servi%C3%A7o-SMTP)
